@@ -60,6 +60,7 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
+
 ![Test 01](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app212-grades/tests/test%2001.PNG)
 
 ## Testing Stage 2
@@ -80,6 +81,7 @@ The tests can be completed using the BlueJ object-bench and some test code.  The
 The text file should be stored in the repository, and a link to that file added here.
 
 <em>To be added by the student</em>
+![Test 02](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app212-grades/tests/test%2002.PNG)
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app212-grades/tests/test%2001.txt)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app212-grades/tests/test%2002.txt)
