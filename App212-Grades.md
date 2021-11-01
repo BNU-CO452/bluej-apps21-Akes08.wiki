@@ -95,7 +95,6 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. The app has no user interface
 2. The app can add multiple modules into a single course class.
