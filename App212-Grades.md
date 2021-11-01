@@ -97,8 +97,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The app has no user interface
+2. The app can add multiple modules into a single course class.
+3. The app is limited to four modules.
+4. Students are limited to one course as all modules are linked to the course class.
+5. The app can calculate an average grade after module marks are added.
