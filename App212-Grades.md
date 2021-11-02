@@ -97,7 +97,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 
 1. The app has no user interface
-2. The app can add multiple modules into a single course class.
+2. The app could have a feature to stop duplication of modules
 3. The app is limited to four modules.
 4. Students are limited to one course as all modules are linked to the course class.
 5. The app could have a feature to have a module with more than 15 credits.
