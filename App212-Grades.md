@@ -100,4 +100,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. The app can add multiple modules into a single course class.
 3. The app is limited to four modules.
 4. Students are limited to one course as all modules are linked to the course class.
-5. The app can calculate an average grade after module marks are added.
+5. The app could have a feature to have a module with more than 15 credits.
