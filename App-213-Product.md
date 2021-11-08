@@ -51,7 +51,7 @@ Test your app by:-
 *to be replaced by the student*
 ![test 01](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/test%2001.PNG)
 
-*this image should be replaced by a screen shot taken by the student*
+[test 01](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/test%2001.txt)
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
