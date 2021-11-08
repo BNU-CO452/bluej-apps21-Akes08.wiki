@@ -51,7 +51,7 @@ Test your app by:-
 *to be replaced by the student*
 ![Test 01](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/test%2001.PNG)
 
-[Test 01 Terminal](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/test%2001.txt)
+[Test Stage 1 Terminal](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/test%2001.txt)
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
