@@ -66,8 +66,7 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 <em>To be added by the student</em>
-
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
+     
 [A Link to the Terminal Window Printout of Tests Stage 2]()     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
