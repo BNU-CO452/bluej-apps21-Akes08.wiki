@@ -66,7 +66,7 @@ Test stage 2 of your app by:-
 
 <em>To be added by the student</em>
      
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+[Tests Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20Item.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
