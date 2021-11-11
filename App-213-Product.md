@@ -67,8 +67,7 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
-     
+[Test Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20item.PNG)     
 [Tests Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20Item.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
