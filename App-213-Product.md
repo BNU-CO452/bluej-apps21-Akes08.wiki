@@ -69,12 +69,11 @@ Test stage 2 of your app by:-
 
 ![Test Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20item.PNG)     
 [Tests Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20Item.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+  
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. Limited to removing one item at a time
 2. The application can't generate a random ID
