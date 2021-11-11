@@ -77,7 +77,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. Limited to removing one item at a time
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+2. The application can't generate a random ID
+3. The application could have a feature to show price of products
+4. The application doesn't have a feature to automate selling items.
+5. The application doesn't have a feature to stop over buying products.
