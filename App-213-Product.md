@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 ![Test Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20item.PNG)     
-[Tests Stage 2 - Remove Product](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20Item.txt)     
+[Tests Stage 2 - Terminal](https://github.com/BNU-CO452/bluej-apps21-Akes08/blob/master/app213-products/tests/Remove%20Item.txt)     
   
 
 ## Evaluation
