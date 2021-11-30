@@ -14,4 +14,4 @@ A paragraph of your interests in computing and why you enrolled in your course
 3. [App21-03-Products](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-213-Product)
 4. [App21-04-Stock](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-214-Stock)
 5. [App21-05-Songs]()
-5. [App21-06-Zuul]()
+5. [App21-06-Zuul](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-216-Zuul)
